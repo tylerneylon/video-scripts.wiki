@@ -4,6 +4,8 @@ Mr. Tyler took the time to make the video and write the script from it using the
 
 When working with this code, you will likely have to read through each section to figure out what to uncomment to make it work. It should be fairly straightforward although by the nature of this part his tutorial, the code does not lend itself to running with all the code at once, at least not the way I have written it.
 
+I like to be able to read the explanation of the tutorial as I am writing the code. You will see lots of text take from the tutorial. It takes a little more time to do it this way but if you refer to it later, it saves time.
+
 Here is the code:
 
 
